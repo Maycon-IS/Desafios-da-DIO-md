@@ -1,0 +1,11 @@
+build/
+assets/models/*.dat
+.vs/v
+
+__pycache__/
+*.pyc
+
+.venv/
+venv/
+
+registro_simulado.txt
